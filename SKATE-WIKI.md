@@ -1,4 +1,4 @@
-# Skate Wiki
+# **_Skate Wiki_**
 **Este é um site informativo sobre skateboard, tudo que voce quer saber sobre o esporte está aqui, cultura do skate, lifestile, curiosidades, nomes importantes para a historia do esporte e mais**
 
 ## SK8-O que é?
